@@ -1,0 +1,88 @@
+{
+  "username": "HassaanByteMaster",
+  "name": "HASSAAN",
+  "role": "Front-end developer who ships whole products",
+  "location": "Cairo, Egypt",
+  "photo": {
+    "file": "profile/photo.jpg",
+    "crop": null,
+    "backgroundTolerance": 14
+  },
+  "about": [
+    { "message": "build Basla, an order system for cafes", "date": "today" },
+    { "message": "learn to put AI agents inside web apps", "date": "this week" },
+    { "message": "ship ana-baqra, an audio site for new readers", "date": "Dec 2026" },
+    { "message": "start my first front-end job, at Addicta", "date": "2024" }
+  ],
+  "stack": [
+    { "name": "React", "icon": "react" },
+    { "name": "Next.js", "icon": "nextdotjs" },
+    { "name": "TypeScript", "icon": "typescript" },
+    { "name": "JavaScript", "icon": "javascript" },
+    { "name": "HTML", "icon": "html5" },
+    { "name": "CSS", "icon": "css" },
+    { "name": "Tailwind", "icon": "tailwindcss" },
+    { "name": "Redux", "icon": "redux" },
+    { "name": "Node.js", "icon": "nodedotjs" },
+    { "name": "Express", "icon": "express" },
+    { "name": "MongoDB", "icon": "mongodb" },
+    { "name": "PostgreSQL", "icon": "postgresql" },
+    { "name": "Apps Script", "icon": "googleappsscript" },
+    { "name": "Vite", "icon": "vite" },
+    { "name": "Git", "icon": "git" },
+    { "name": "Figma", "icon": "figma" }
+  ],
+  "projects": [
+    {
+      "name": "Basla",
+      "link": "https://github.com/HassaanByteMaster/Basla",
+      "description": "QR menu, cashier screen and kitchen board for a restaurant, running on Google Sheets.",
+      "language": "JavaScript",
+      "tags": ["React", "Vite", "Apps Script"]
+    },
+    {
+      "name": "ana-baqra",
+      "link": "https://github.com/HassaanByteMaster/ana-baqra",
+      "description": "Audio site for an Arabic learn-to-read book. Scan a page and hear it read out.",
+      "language": "HTML",
+      "tags": ["Arabic", "Audio", "QR"]
+    },
+    {
+      "name": "Aoun Al-Muallim",
+      "link": "",
+      "description": "Teaching platform for a Saudi client. I work on the front end as a freelancer.",
+      "language": "TypeScript",
+      "tags": ["Next.js", "Freelance"]
+    },
+    {
+      "name": "DEPI-Front-End-Track",
+      "link": "https://github.com/HassaanByteMaster/DEPI-Front-End-Track",
+      "description": "My tasks and projects from the DEPI front-end development track.",
+      "language": "HTML",
+      "tags": ["CSS", "Coursework"]
+    }
+  ],
+  "links": [
+    { "name": "Instagram", "icon": "instagram", "url": "https://www.instagram.com/the_se7s" },
+    { "name": "GitHub", "icon": "github", "url": "https://github.com/HassaanByteMaster" },
+    { "name": "LinkedIn", "icon": "linkedin", "url": "https://www.linkedin.com/in/hassaanmarwan" },
+    { "name": "Email", "icon": "gmail", "url": "" }
+  ],
+  "ignoreLanguagesFrom": ["HassaanByteMaster"],
+  "colors": {
+    "light": {
+      "card": "#FBF3EC",
+      "border": "#EAD3CC",
+      "text": "#1E0B0C",
+      "muted": "#7A5E5A",
+      "levels": ["#F1E2DD", "#F7C6BF", "#F08A80", "#E1141A", "#9A0B10"]
+    },
+    "dark": {
+      "card": "#140A0B",
+      "border": "#2E1A1C",
+      "text": "#FBF3EC",
+      "muted": "#A98F8B",
+      "levels": ["#24100F", "#5A0D12", "#9A1218", "#E1141A", "#FF5A5E"]
+    }
+  }
+}
